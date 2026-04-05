@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Welcome Page</title>
+</head>
+<body>
+<h2>Welcome, <span th:text="${user}"></span>!</h2>
+<p>Current Server Time: <span th:text="${currentDate}"></span></p>
+<form action="/logout" method="get">
+    <input type="submit" value="Logout">
+</form>
+</body>
+</html>
